@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+</head>
+<body>
+    <form action="#" method="post" novalidate>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full_Name</label>
+            <input type="text" id="name" name="full name" required  minlength="3" maxlength="20" />
+            <br>
+            <br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required  autocomplete="email" />
+            <br>
+            <br>
+            <label for="pass">Password</label>
+            <input type="password" id="pass" name="pass" required minlength="8" />
+            <br>
+            <br>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone"/>
+            <br>
+            <br>
+            <label for="url">Website</label>
+            <input type="url" name="url" id="url" />
+            <br>
+            <br>
+            <label for="date">Birth Date</label>
+            <input type="date" id="date" name="date" min="2005-01-01" max="2025-01-01"/>
+            <br>
+            <br>
+            <p>Gender</p>
+            <input type="radio" name="gender" id="male" value="Male"/>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="Female"/>
+            <label for="female">Female</label>
+            <!-- مش هعمل other -->
+            <br>
+            <br>
+            <label for="box">Subscribe</label>
+            <input type="checkbox" name="subscribe" id="box" value="Subscribe"/>
+            <br>
+            <br>
+            <label for="country">Country</label>
+            <select name="country" id="country">
+                <option value="">Select Country</option>
+                <option value="egypt">Egypt</option>
+                <option value="uk">UK</option>
+                <option value="sudan">Sudan</option>
+            </select>
+            <br>
+            <br>
+            <label for="lang">Language</label>
+            <input list="lang" id="lang" name="lang"/>
+            <datalist id="lang">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JS">JS</option>
+                <option value="Python">Python</option>
+                <option value="PHP">PHP</option>
+            </datalist>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>
